@@ -1,0 +1,39 @@
+body{
+    margin: auto;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+input{
+    padding: 15px;
+    border: 1px solid #5f9341;;
+    font-size: 25px;
+    box-sizing: border-box;
+    width: 100%;
+}
+button{
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #5f9341;
+    color: white;
+    font-weight: bold;
+}
+
+#delete-el{
+    background-color: white;
+    color: #5f9341;
+}
+ul{
+    padding-left: 0;
+}
+
+a{
+    display: block;
+    margin: 10px 0;
+    font-size: 20px;
+    color: #3333ff;
+    text-decoration: underline;
+    list-style: none;
+}
